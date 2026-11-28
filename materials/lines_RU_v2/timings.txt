@@ -1,0 +1,12 @@
+Kvoka cakes — RU voiceover (Gemini TTS, voice Callirrhoe). Aligned to kvoka_PRESENTATION_RU_v2.mp4 from 0:00. Full track = voice_RU_Callirrhoe_v2.wav (70.68 s).
+line01.wav    0.35 –   2.97 s
+line02.wav    5.15 –  10.89 s
+line03.wav   11.00 –  16.23 s
+line04.wav   17.00 –  22.43 s
+line05.wav   24.90 –  30.02 s
+line06.wav   33.90 –  39.34 s
+line07.wav   41.55 –  47.78 s
+line08.wav   47.90 –  52.69 s
+line09.wav   52.90 –  57.32 s
+line10.wav   57.90 –  60.22 s
+line11.wav   61.30 –  65.34 s

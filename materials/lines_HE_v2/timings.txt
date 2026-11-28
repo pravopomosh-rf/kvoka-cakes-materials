@@ -1,0 +1,12 @@
+Kvoka cakes — HE voiceover (Gemini TTS, voice Callirrhoe). Aligned to kvoka_PRESENTATION_HE_v2.mp4 from 0:00. Full track = voice_HE_Callirrhoe_v2.wav (70.68 s).
+line01.wav    0.35 –   3.15 s
+line02.wav    5.50 –  10.07 s
+line03.wav   11.00 –  16.70 s
+line04.wav   17.00 –  21.60 s
+line05.wav   24.90 –  29.39 s
+line06.wav   33.90 –  38.99 s
+line07.wav   41.90 –  47.19 s
+line08.wav   47.90 –  52.29 s
+line09.wav   52.90 –  56.79 s
+line10.wav   57.90 –  59.96 s
+line11.wav   61.30 –  65.51 s
